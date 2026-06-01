@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+*.npy
+*.npz
+*.pkl
+*.mat
+*.h5
+*.csv
+
+data/
+results/
+outputs/
+figures/
